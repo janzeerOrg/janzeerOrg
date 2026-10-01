@@ -16,7 +16,7 @@ block, a fixed supply of 100,000,000 JNZ, and wallets that never hand your keys 
 | 🌐 Website | [janzeer.org](https://janzeer.org) |
 | 🔎 Explorer and web wallet | [explorer.janzeer.org](https://explorer.janzeer.org) |
 | 📱 Wallet app | [janzeer-wallet](https://github.com/janzeerorg/janzeer-wallet) — Android, Linux, Windows, macOS |
-| 🧩 SDKs | [TypeScript](https://github.com/janzeerorg/janzeer-sdk-ts) · [Dart](https://github.com/janzeerorg/janzeer-sdk-dart) · [Kotlin](https://github.com/janzeerorg/janzeer-sdk-kotlin) · [conformance vectors](https://github.com/janzeerorg/janzeer-sdk-conformance) |
+| 🧩 SDKs | [TypeScript](https://github.com/janzeerorg/janzeer-sdk-ts) · [Dart](https://github.com/janzeerorg/janzeer-sdk-dart) · [Kotlin](https://github.com/janzeerorg/janzeer-sdk-kotlin) · [Python](https://github.com/janzeerorg/janzeer-sdk-python) · [Go](https://github.com/janzeerorg/janzeer-sdk-go) · [conformance vectors](https://github.com/janzeerorg/janzeer-sdk-conformance) |
 | 🖥️ Run a validator | [node downloads](https://github.com/janzeerorg/janzeer-node/releases) |
 | 📚 Documentation | [janzeer-docs](https://github.com/janzeerorg/janzeer-docs) — white paper, yellow paper, guides, in English and Arabic |
 | ✉️ Contact | janzeeer@proton.me · [Telegram](https://t.me/janzeerorg) · [X](https://x.com/janzeerorg) |
