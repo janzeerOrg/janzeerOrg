@@ -18,6 +18,7 @@ block, a fixed supply of 100,000,000 JNZ, and wallets that never hand your keys 
 | 📱 Wallet app | [janzeer-wallet](https://github.com/janzeerorg/janzeer-wallet) — Android, Linux, Windows, macOS |
 | 🧩 SDKs | [TypeScript](https://github.com/janzeerorg/janzeer-sdk-ts) · [Dart](https://github.com/janzeerorg/janzeer-sdk-dart) · [Kotlin](https://github.com/janzeerorg/janzeer-sdk-kotlin) · [Python](https://github.com/janzeerorg/janzeer-sdk-python) · [Go](https://github.com/janzeerorg/janzeer-sdk-go) · [conformance vectors](https://github.com/janzeerorg/janzeer-sdk-conformance) |
 | 🖥️ Run a validator | [node downloads](https://github.com/janzeerorg/janzeer-node/releases) |
+| ⌨️ Command line | [janzeer-cli](https://github.com/janzeerorg/janzeer-cli) — `jz`: read and watch the chain, a local encrypted wallet, send, look after a node; Linux, Windows, or the jar |
 | 📚 Documentation | [janzeer-docs](https://github.com/janzeerorg/janzeer-docs) — white paper, yellow paper, guides, in English and Arabic |
 | ✉️ Contact | info@janzeer.org · [Telegram](https://t.me/janzeerorg) · [X](https://x.com/janzeerorg) |
 
