@@ -2,12 +2,12 @@
   <a href="https://janzeer.org"><img src="banner.png" alt="Janzeer — جنزير — The blockchain that decentralizes itself" width="100%"></a>
 </p>
 
-**Janzeer** (جنزير, "chain") is a stake-free, permissionless Layer-1 blockchain: 15-second blocks, finality in one
+**Janzeer** (جنزير, "chain") is a permissionless Layer-1 blockchain: 15-second blocks, finality in one
 block, a fixed supply of 100,000,000 JNZ, and wallets that never hand your keys to anyone.
 
 <div dir="rtl">
 
-**جنزير** سلسلة كتل من الطبقة الأولى، بلا رهن وبلا إذن: كتلة كل 15 ثانية، نهائية في كتلة واحدة، معروض ثابت 100,000,000 JNZ، ومحافظ لا تسلّم مفاتيحك لأحد.
+**جنزير** سلسلة كتل من الطبقة الأولى، بلا إذن: كتلة كل 15 ثانية، نهائية في كتلة واحدة، معروض ثابت 100,000,000 JNZ، ومحافظ لا تسلّم مفاتيحك لأحد.
 
 </div>
 
